@@ -1,22 +1,11 @@
 {
   "name": "canvas-mcp",
-  "version": "1.1.0",
-  "description": "MCP server for Canvas LMS — connects Claude to your school's Canvas",
+  "version": "1.0.0",
+  "description": "MCP server for Canvas LMS",
   "type": "module",
   "main": "dist/index.js",
-  "bin": {
-    "canvas-mcp": "dist/index.js"
-  },
-  "files": [
-    "dist"
-  ],
-  "engines": {
-    "node": ">=18"
-  },
   "scripts": {
     "build": "tsc",
-    "postbuild": "chmod +x dist/index.js",
-    "prepublishOnly": "npm run build",
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js"
   },
